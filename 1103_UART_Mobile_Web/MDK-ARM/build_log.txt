@@ -1,0 +1,17 @@
+*** Using Compiler 'V5.06 update 3 (build 300)', folder: 'D:\KEILL\ARM\ARMCC\Bin'
+Build target 'DSGLCD_Lab'
+compiling main.c...
+../Core/Src/main.c(80): warning:  #177-D: function "seg_write" was declared but never referenced
+  static void seg_write(uint16_t word)
+../Core/Src/main.c(86): warning:  #177-D: function "cmd" was declared but never referenced
+  static void cmd(uint8_t c)
+../Core/Src/main.c(92): warning:  #177-D: function "data" was declared but never referenced
+  static void data(uint16_t d)
+../Core/Src/main.c(98): warning:  #177-D: function "read8" was declared but never referenced
+  static uint8_t read8(void)
+../Core/Src/main.c: 4 warnings, 0 errors
+linking...
+Program Size: Code=3874 RO-data=442 RW-data=28 ZI-data=1796  
+FromELF: creating hex file...
+"DSGLCD_Lab\DSGLCD_Lab.axf" - 0 Error(s), 4 Warning(s).
+Build Time Elapsed:  00:00:04
